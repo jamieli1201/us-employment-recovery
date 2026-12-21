@@ -1,6 +1,6 @@
 # Industry Job Losses and Recovery After the Great Recession
 
-How far did jobs fall in each U.S. industry during the 2007–09 recession, and how long did they take to come back? I answered that in R with monthly BLS payroll data for 16 industries, 2006 to 2015.
+How far did jobs fall in each U.S. industry during the 2007–09 recession, and how long did they take to come back? I answered that in R with monthly BLS payroll data for 15 industries plus the national total, 2006 to 2015.
 
 **Data:** U.S. Bureau of Labor Statistics, Current Employment Statistics (CES). Monthly, seasonally adjusted employment by supersector, January 2006 – December 2015, in thousands of jobs. Public domain. Included as `bls_us_employment_2006_2015.csv`.
 **Tools:** R (dplyr, tidyr, ggplot2, lm).
